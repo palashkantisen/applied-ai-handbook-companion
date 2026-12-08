@@ -25,6 +25,6 @@ Move beyond simply using AI. Learn how it works, how to build with it, and how t
 
 [Open the companion download page](https://github.com/palashkantisen/applied-ai-handbook-companion/releases/tag/v2.0.0)
 
-Download and extract the companion ZIP, then start with README.txt.
+Download Book_1_Companion_v2.0.0.zip under Assets, extract it, then open Book_1_Companion/START_HERE.txt. 
 
 [View the book on Amazon](https://www.amazon.com.au/dp/B0HSQ9DFF5) 
