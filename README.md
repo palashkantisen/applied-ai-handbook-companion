@@ -23,7 +23,7 @@ With 48 chapters across 12 modules, the handbook includes architecture diagrams,
 Whether you're exploring AI for the first time or designing AI solutions for an enterprise, this book aims to help you understand the technology, make informed decisions and apply what you've learned.
 Move beyond simply using AI. Learn how it works, how to build with it, and how to architect it responsibly.
 
-[Open the companion download page](https://github.com/palashkantisen/applied-ai-handbook-companion/releases/tag/v1.0.0)
+[Open the companion download page](https://github.com/palashkantisen/applied-ai-handbook-companion/releases/tag/v2.0.0)
 
 Download and extract the companion ZIP, then start with README.txt.
 
